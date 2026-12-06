@@ -1,6 +1,6 @@
 # Twitter Data Pipeline Project
 
-Click [HERE](https://github.com/choijin/Twitter_Data_Pipeline_ETL/tree/main/airflow-docker) to see the full and detailed script
+Click [HERE](https://github.com/choijin/twitter-data-pipeline-etl/tree/main/airflow-docker) to see the full and detailed script
 
 ## Project Overview
 Data engineering project using Airflow to perform ETL process on Twitter data and executing tasks inside Docker containers
